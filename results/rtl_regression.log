@@ -1,0 +1,8 @@
+PASS F1: Reset state verified
+PASS F2: Single byte transmit verified
+PASS F3: Single byte receive verified (0x3c)
+PASS F4: 256 random loopback bytes matched with 0 mismatches
+PASS F5: Framing error detected
+PASS F6: Overrun error detected
+ALL RTL REGRESSION TESTS (F1-F6) PASSED
+/mnt/c/Users/Ganesh Sabne/Crucible/workspace/ssa-iitb-winter26-i1-uart/tb/uart_tb.v:214: $finish called at 421845000 (1ps)
