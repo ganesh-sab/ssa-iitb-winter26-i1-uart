@@ -1,0 +1,18 @@
+# Simulation artifacts
+*.vcd
+*.vvp
+obj_dir/
+__pycache__/
+*.pyc
+
+# Large physical design outputs (upload .gds to GitHub Releases instead)
+*.gds
+*.gds.gz
+*.odb
+*.def
+*.spef
+
+# OS and editor files
+Thumbs.db
+.DS_Store
+.vscode/
