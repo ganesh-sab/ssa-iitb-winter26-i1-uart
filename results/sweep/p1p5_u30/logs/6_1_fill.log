@@ -1,0 +1,16 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 16 thread(s).
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1797541142-ed1652ed.blib
+read_db ./results/sky130hd/uart/p1p5_u30/5_route.odb
+read_sdc ./results/sky130hd/uart/p1p5_u30/5_route.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+exec cp ./results/sky130hd/uart/p1p5_u30/5_route.sdc ./results/sky130hd/uart/p1p5_u30/6_1_fill.sdc
+exec cp ./results/sky130hd/uart/p1p5_u30/5_route.odb ./results/sky130hd/uart/p1p5_u30/6_1_fill.odb
+Elapsed time: 0:00.34[h:]min:sec. CPU time: user 0.27 sys 0.07 (99%). Peak memory: 117228KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_1_fill               .odb          0        0     1.00      114 f3cc3d4ec2
+6_1_fill               .sdc                                       2d0c7eff07

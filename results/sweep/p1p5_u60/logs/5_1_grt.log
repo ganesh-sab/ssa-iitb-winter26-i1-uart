@@ -1,0 +1,519 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 16 thread(s).
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1797541142-ed1652ed.blib
+read_db ./results/sky130hd/uart/p1p5_u60/4_cts.odb
+read_sdc ./results/sky130hd/uart/p1p5_u60/4_cts.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   uart
+Die area:                 ( 0 0 ) ( 91195 91195 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     808
+Number of terminals:      46
+Number of snets:          2
+Number of nets:           741
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 156.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 20422.
+[INFO DRT-0033] mcon shape region query size = 11924.
+[INFO DRT-0033] met1 shape region query size = 2510.
+[INFO DRT-0033] via shape region query size = 480.
+[INFO DRT-0033] met2 shape region query size = 319.
+[INFO DRT-0033] via2 shape region query size = 384.
+[INFO DRT-0033] met3 shape region query size = 301.
+[INFO DRT-0033] via3 shape region query size = 384.
+[INFO DRT-0033] met4 shape region query size = 120.
+[INFO DRT-0033] via4 shape region query size = 18.
+[INFO DRT-0033] met5 shape region query size = 30.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0078]   Complete 1215 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 156 unique inst patterns.
+[INFO DRT-0084]   Complete 211 groups.
+#scanned instances     = 808
+#unique  instances     = 156
+#stdCellGenAp          = 4617
+#stdCellValidPlanarAp  = 7
+#stdCellValidViaAp     = 3420
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 2252
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:27, elapsed time = 00:00:02, memory = 135.09 (MB), peak = 134.79 (MB)
+set_global_routing_layer_adjustment met1 0.10000000149011612
+set_global_routing_layer_adjustment met2 0.10000000149011612
+set_global_routing_layer_adjustment met3 0.10000000149011612
+set_global_routing_layer_adjustment met4 0.10000000149011612
+set_global_routing_layer_adjustment met5 0.10000000149011612
+global_route -congestion_report_file ./reports/sky130hd/uart/p1p5_u60/congestion.rpt -congestion_iterations 10 -congestion_report_iter_step 5 -verbose -use_cugr
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 1287
+[INFO GRT-0019] Found 10 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 20
+Design statistics
+Nets:                736
+Special nets:        2
+Routing layers:      6
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal       2265          2039          9.98%
+met2       Vertical         2262          2036          9.99%
+met3       Horizontal       1530          1377          10.00%
+met4       Vertical          996           896          10.04%
+met5       Horizontal        180           163          9.44%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Stage 2: Re-route of nets with negative slack.
+Routing statistics
+Wire length:           51389
+Total via count:       4226
+Total congestion:      0.00
+Min resource:          0.00
+Bottleneck:            (5, 0, 2)
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)
+--------------------------------------------------------------------------
+li1       V         0.00         0.00         0.00         0.00       0.00
+met1      H      2038.82       958.00       214.29      1172.29      57.50
+met2      V      2036.09      1165.00       166.70      1331.70      65.40
+met3      H      1377.00       200.62        38.18       238.80      17.34
+met4      V       896.40       205.13        22.51       227.64      25.40
+met5      H       163.20        10.00         4.90        14.90       9.13
+--------------------------------------------------------------------------
+Total            6511.51      2538.75       446.58      2985.33      45.85
+[INFO GRT-0018] Total wirelength: 29745 um
+[INFO GRT-0014] Routed nets: 736
+[INFO GRT-0303] Global routing runtime = 00:00:00
+estimate_parasitics
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       748
+       10 |     +0.0% |       0 |       0 |             0 |       738
+       20 |     +0.0% |       0 |       0 |             0 |       728
+       30 |     +0.0% |       0 |       0 |             0 |       718
+       40 |     +0.0% |       0 |       0 |             0 |       708
+       50 |     +0.0% |       0 |       0 |             0 |       698
+       60 |     +0.0% |       0 |       0 |             0 |       688
+       70 |     +0.0% |       0 |       0 |             0 |       678
+       80 |     +0.0% |       0 |       0 |             0 |       668
+       90 |     +0.0% |       0 |       0 |             0 |       658
+      100 |     +0.0% |       0 |       0 |             0 |       648
+      110 |     +0.0% |       0 |       0 |             0 |       638
+      120 |     +0.0% |       0 |       0 |             0 |       628
+      130 |     +0.0% |       0 |       0 |             0 |       618
+      140 |     +0.0% |       0 |       0 |             0 |       608
+      150 |     +0.0% |       0 |       0 |             0 |       598
+      160 |     +0.0% |       0 |       0 |             0 |       588
+      170 |     +0.0% |       0 |       0 |             0 |       578
+      180 |     +0.0% |       0 |       0 |             0 |       568
+      190 |     +0.0% |       0 |       0 |             0 |       558
+      200 |     +0.0% |       0 |       0 |             0 |       548
+      210 |     +0.0% |       0 |       0 |             0 |       538
+      220 |     +0.0% |       0 |       0 |             0 |       528
+      230 |     +0.0% |       0 |       0 |             0 |       518
+      240 |     +0.0% |       0 |       0 |             0 |       508
+      250 |     +0.0% |       0 |       0 |             0 |       498
+      260 |     +0.0% |       0 |       0 |             0 |       488
+      270 |     +0.0% |       0 |       0 |             0 |       478
+      280 |     +0.0% |       0 |       0 |             0 |       468
+      290 |     +0.0% |       0 |       0 |             0 |       458
+      300 |     +0.0% |       0 |       0 |             0 |       448
+      310 |     +0.0% |       0 |       0 |             0 |       438
+      320 |     +0.0% |       0 |       0 |             0 |       428
+      330 |     +0.0% |       0 |       0 |             0 |       418
+      340 |     +0.0% |       0 |       0 |             0 |       408
+      350 |     +0.0% |       0 |       0 |             0 |       398
+      360 |     +0.0% |       0 |       0 |             0 |       388
+      370 |     +0.0% |       0 |       0 |             0 |       378
+      380 |     +0.0% |       0 |       0 |             0 |       368
+      390 |     +0.0% |       0 |       0 |             0 |       358
+      400 |     +0.0% |       0 |       0 |             0 |       348
+      410 |     +0.0% |       0 |       0 |             0 |       338
+      420 |     +0.0% |       0 |       0 |             0 |       328
+      430 |     +0.0% |       0 |       0 |             0 |       318
+[WARNING RSZ-0104] Net _459_ only has one pin. Check if it is intended to be dangling.
+      440 |     +0.0% |       0 |       0 |             0 |       308
+[WARNING RSZ-0104] Net _458_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _457_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _456_ only has one pin. Check if it is intended to be dangling.
+      450 |     +0.0% |       0 |       0 |             0 |       298
+[WARNING RSZ-0104] Net _455_ only has one pin. Check if it is intended to be dangling.
+      460 |     +0.0% |       0 |       0 |             0 |       288
+      470 |     +0.0% |       0 |       0 |             0 |       278
+      480 |     +0.0% |       0 |       0 |             0 |       268
+      490 |     +0.0% |       0 |       0 |             0 |       258
+      500 |     +0.0% |       0 |       0 |             0 |       248
+      510 |     +0.0% |       0 |       0 |             0 |       238
+      520 |     +0.0% |       0 |       0 |             0 |       228
+      530 |     +0.0% |       0 |       0 |             0 |       218
+      540 |     +0.0% |       0 |       0 |             0 |       208
+      550 |     +0.0% |       0 |       0 |             0 |       198
+      560 |     +0.0% |       0 |       0 |             0 |       188
+      570 |     +0.0% |       0 |       0 |             0 |       178
+      580 |     +0.0% |       0 |       0 |             0 |       168
+      590 |     +0.0% |       0 |       0 |             0 |       158
+      600 |     +0.0% |       0 |       0 |             0 |       148
+      610 |     +0.0% |       0 |       0 |             0 |       138
+      620 |     +0.0% |       0 |       0 |             0 |       128
+      630 |     +0.0% |       0 |       0 |             0 |       118
+      640 |     +0.0% |       0 |       0 |             0 |       108
+      650 |     +0.0% |       0 |       0 |             0 |        98
+      660 |     +0.0% |       0 |       0 |             0 |        88
+      670 |     +0.0% |       0 |       0 |             0 |        78
+      680 |     +0.0% |       0 |       0 |             0 |        68
+      690 |     +0.0% |       0 |       0 |             0 |        58
+      700 |     +0.0% |       0 |       0 |             0 |        48
+      710 |     +0.0% |       0 |       0 |             0 |        38
+      720 |     +0.0% |       0 |       0 |             0 |        28
+      730 |     +0.0% |       0 |       0 |             0 |        18
+      740 |     +0.0% |       0 |       0 |             0 |         8
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.06s
+global_route -start_incremental
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 97.5%
+[INFO DPL-0501] Legalized with 0 moves: displacement total 0.0 u, max 0.0 u; HPWL 16322.8 -> 16322.8 u (+0.0 %).
+[INFO DPL-0500] Runtime: 0.00s
+global_route -end_incremental -congestion_report_file ./reports/sky130hd/uart/p1p5_u60/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+estimate_parasitics
+repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -match_cell_footprint -verbose
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 91 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 91 out of 91 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |    TNS     |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpoint
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.704 |      -39.2 |     91 | uart_rx_inst.m_axis_tdata_reg\[6\]$_SDFFE_PP0P_/D
+       9* |       0 |       5 |        1 |      0 |     2 |    +0.4% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      10* |       0 |       5 |        1 |      0 |     2 |    +0.4% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      10* |       0 |       5 |        1 |      0 |     2 |    +0.4% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      11* |       0 |       5 |        1 |      0 |     2 |    +0.4% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      12* |       0 |       5 |        1 |      0 |     2 |    +0.4% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      13* |       0 |       5 |        1 |      0 |     2 |    +0.4% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      14* |       0 |       5 |        1 |      0 |     2 |    +0.4% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      15* |       0 |       5 |        1 |      0 |     2 |    +0.4% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      16* |       0 |       5 |        1 |      0 |     2 |    +0.4% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      17* |       0 |       5 |        1 |      0 |     2 |    +0.4% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      20* |       0 |       7 |        1 |      0 |     2 |    +0.5% |   -0.678 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      21* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      22* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      23* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      24* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      25* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      26* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      27* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      28* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      29* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      30* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      32* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      33* |       0 |       6 |        1 |      0 |     2 |    +0.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      38* |       0 |       8 |        1 |      0 |     2 |    +0.6% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      39* |       0 |       8 |        1 |      0 |     2 |    +0.6% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      40* |       0 |       8 |        1 |      0 |     2 |    +0.6% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      40* |       0 |       8 |        1 |      0 |     2 |    +0.6% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      45* |       0 |       8 |        1 |      0 |     2 |    +0.6% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      50* |       0 |      12 |        1 |      0 |     2 |    +1.0% |   -0.676 |      -39.1 |     91 | uart_rx_inst.prescale_reg\[17\]$_SDFFE_PP0P_/D
+      53* |       0 |      10 |        1 |      0 |     2 |    +0.7% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      54* |       0 |      10 |        1 |      0 |     2 |    +0.7% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      57* |       0 |      12 |        1 |      0 |     2 |    +0.9% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      58* |       0 |      12 |        1 |      0 |     2 |    +0.9% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      59* |       0 |      12 |        1 |      0 |     2 |    +0.9% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      60* |       0 |      12 |        1 |      0 |     2 |    +0.9% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      61* |       0 |      12 |        1 |      0 |     2 |    +0.9% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      64* |       0 |      12 |        1 |      0 |     2 |    +0.9% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      66* |       0 |      12 |        1 |      0 |     2 |    +0.9% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      67* |       0 |      12 |        1 |      0 |     2 |    +0.9% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      69* |       0 |      12 |        1 |      0 |     2 |    +0.9% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      70* |       0 |      12 |        1 |      0 |     2 |    +0.9% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      74* |       0 |      15 |        1 |      0 |     3 |    +1.1% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      77* |       0 |      17 |        1 |      0 |     3 |    +1.3% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      80* |       0 |      19 |        1 |      0 |     3 |    +1.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      82* |       0 |      19 |        1 |      0 |     5 |    +1.5% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      85* |       0 |      21 |        1 |      0 |     5 |    +1.7% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      87* |       0 |      21 |        1 |      0 |     5 |    +1.7% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      90* |       0 |      22 |        1 |      0 |     6 |    +1.7% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      91* |       0 |      22 |        1 |      0 |     5 |    +1.7% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      93* |       0 |      23 |        1 |      0 |     5 |    +1.8% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      94* |       0 |      23 |        1 |      0 |     5 |    +1.8% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+      97* |       0 |      24 |        1 |      0 |     5 |    +2.1% |   -0.670 |      -39.4 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     100* |       0 |      26 |        1 |      0 |     5 |    +2.3% |   -0.670 |      -39.5 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     101* |       0 |      24 |        1 |      0 |     5 |    +2.1% |   -0.670 |      -39.4 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     106* |       0 |      25 |        1 |      0 |     5 |    +2.1% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     110* |       0 |      27 |        1 |      0 |     6 |    +2.4% |   -0.670 |      -40.0 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     111* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     116* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     120* |       0 |      26 |        2 |      1 |     6 |    +2.8% |   -0.670 |      -40.6 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     121* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     126* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     130* |       0 |      26 |        2 |      1 |     6 |    +2.8% |   -0.670 |      -40.6 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     131* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     136* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     140* |       0 |      26 |        2 |      1 |     6 |    +2.8% |   -0.670 |      -40.6 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     141* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     146* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     150* |       0 |      26 |        2 |      1 |     6 |    +2.8% |   -0.670 |      -40.6 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     151* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     156* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     160* |       0 |      26 |        2 |      1 |     6 |    +2.8% |   -0.670 |      -40.6 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     161* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     164* |       0 |      26 |        1 |      0 |     5 |    +2.2% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     170* |       0 |      31 |        1 |      0 |     5 |    +2.6% |   -0.670 |      -39.4 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     170* |       0 |      27 |        1 |      0 |     5 |    +2.3% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     173* |       0 |      27 |        1 |      0 |     5 |    +2.3% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     180* |       0 |      31 |        1 |      0 |     7 |    +2.6% |   -0.670 |      -39.7 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     180* |       0 |      27 |        1 |      0 |     5 |    +2.3% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     183* |       0 |      27 |        1 |      0 |     5 |    +2.3% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     186* |       0 |      27 |        1 |      0 |     5 |    +2.3% |   -0.670 |      -39.2 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     190* |       0 |      29 |        1 |      0 |     6 |    +2.3% |   -0.670 |      -39.7 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     192* |       1 |      30 |        1 |      0 |     6 |    +2.2% |   -0.670 |      -39.7 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     200* |       1 |      34 |        2 |      0 |     8 |    +2.7% |   -0.670 |      -39.8 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     207* |       1 |      34 |        1 |      0 |     6 |    +2.6% |   -0.670 |      -39.8 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     210* |       1 |      34 |        1 |      0 |     8 |    +2.6% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     220* |       1 |      40 |        2 |      0 |    11 |    +3.2% |   -0.670 |      -40.1 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     222* |       1 |      36 |        2 |      0 |     8 |    +2.9% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     228* |       1 |      36 |        2 |      0 |     8 |    +2.9% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     229* |       1 |      36 |        2 |      0 |     8 |    +2.9% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     230* |       1 |      36 |        2 |      0 |     8 |    +2.9% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     235* |       1 |      36 |        2 |      0 |     8 |    +2.9% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     236* |       1 |      36 |        2 |      0 |     8 |    +2.9% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     239* |       1 |      38 |        2 |      0 |     8 |    +3.0% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     240* |       1 |      38 |        2 |      0 |     8 |    +3.0% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     242* |       1 |      40 |        2 |      0 |     8 |    +3.2% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     247* |       1 |      42 |        3 |      0 |     9 |    +3.5% |   -0.670 |      -39.8 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     248* |       1 |      42 |        3 |      0 |     9 |    +3.5% |   -0.670 |      -39.8 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     250* |       1 |      43 |        3 |      0 |     9 |    +3.6% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     253* |       1 |      45 |        3 |      0 |    10 |    +3.7% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     256* |       1 |      47 |        3 |      0 |    10 |    +3.8% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     260* |       1 |      50 |        3 |      0 |    10 |    +4.2% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     262* |       1 |      51 |        3 |      0 |    11 |    +4.2% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     263* |       1 |      51 |        3 |      0 |    11 |    +4.2% |   -0.670 |      -39.9 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     270* |       1 |      55 |        3 |      0 |    13 |    +4.6% |   -0.670 |      -40.0 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     270* |       1 |      55 |        3 |      0 |    12 |    +4.6% |   -0.670 |      -40.0 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     275* |       1 |      58 |        6 |      0 |    12 |    +5.0% |   -0.670 |      -39.5 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     276* |       1 |      58 |        6 |      0 |    12 |    +5.0% |   -0.670 |      -39.5 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     277* |       1 |      58 |        6 |      0 |    12 |    +5.0% |   -0.670 |      -39.5 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     280* |       1 |      60 |        6 |      0 |    12 |    +5.3% |   -0.670 |      -39.4 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     282* |       1 |      61 |        6 |      1 |    12 |    +5.4% |   -0.670 |      -39.4 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     283* |       1 |      61 |        6 |      1 |    12 |    +5.4% |   -0.670 |      -39.4 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     284* |       1 |      61 |        6 |      1 |    12 |    +5.4% |   -0.670 |      -39.4 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     285* |       1 |      61 |        6 |      1 |    12 |    +5.4% |   -0.670 |      -39.4 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     286* |       1 |      61 |        6 |      1 |    12 |    +5.4% |   -0.670 |      -39.4 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     288* |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     289* |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     290* |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     290* |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     291* |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     292* |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     292* |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     91 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     293+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     294+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     295+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     296+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     297+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     298+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     299+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     300+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     300+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     301+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     302+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     303+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     304+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     305+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     306+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     307+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     308+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     309+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     310+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     310+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     311+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     312+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     313+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     314+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     315+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     316+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     317+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     318+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     319+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     320+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     320+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     321+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     322+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     323+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     324+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     325+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     326+ |       1 |      62 |        6 |      1 |    12 |    +5.6% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     328+ |       1 |      63 |        6 |      1 |    12 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     329+ |       1 |      63 |        6 |      1 |    12 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     330+ |       1 |      63 |        6 |      1 |    12 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     330+ |       1 |      63 |        6 |      1 |    12 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     331+ |       1 |      63 |        6 |      1 |    12 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     332+ |       1 |      63 |        6 |      1 |    12 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     334+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     335+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     336+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     337+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     338+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     339+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     340+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     340+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     341+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     342+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     343+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     344+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     345+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     346+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     347+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     348+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     349+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     350+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     350+ |       1 |      63 |        6 |      1 |    13 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     352+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     353+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     354+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     355+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     356+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     357+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     358+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     359+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     360+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     360+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     361+ |       1 |      63 |        6 |      1 |    14 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     364+ |       1 |      63 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     365+ |       1 |      63 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     366+ |       1 |      63 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     367+ |       1 |      63 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.3 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     369+ |       1 |      64 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.2 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     370+ |       1 |      64 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.2 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     370+ |       1 |      64 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.2 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     371+ |       1 |      64 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.2 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     372+ |       1 |      64 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.2 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     373+ |       1 |      64 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.2 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     374+ |       1 |      64 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.2 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     375+ |       1 |      64 |        6 |      1 |    16 |    +5.8% |   -0.670 |      -39.2 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+     377+ |       1 |      64 |        6 |      1 |    17 |    +5.8% |   -0.670 |      -39.2 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+    final |       1 |      64 |        6 |      1 |    17 |    +5.8% |   -0.670 |      -39.2 |     78 | uart_rx_inst.bit_cnt\[1\]$_SDFFE_PP0P_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0059] Removed 1 buffers.
+[INFO RSZ-0040] Inserted 6 buffers.
+[INFO RSZ-0051] Resized 64 instances: 64 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 17 instances.
+[INFO RSZ-0049] Cloned 1 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 2.86s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.03s
+global_route -start_incremental
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 103.2%
+[ERROR DPL-0038] Utilization greater than 100%, impossible to legalize
+Writing failure checkpoint ./results/sky130hd/uart/p1p5_u60/5_1_grt-failed.odb
+DPL-0038
+    while executing
+"dpl::detailed_placement_cmd $max_displacement_x $max_displacement_y  $file_name [info exists flags(-incremental)]  [info exists flags(-use_diamond_leg..."
+    (procedure "detailed_placement" line 58)
+    invoked from within
+"detailed_placement -quiet"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel 1 [list $cmd {*}$args]"
+    (procedure "log_cmd" line 13)
+    invoked from within
+"log_cmd detailed_placement {*}$::env(DETAIL_PLACEMENT_ARGS) {*}$args"
+    (procedure "detailed_placement_helper" line 2)
+    invoked from within
+"detailed_placement_helper -quiet"
+    invoked from within
+"if { !$::env(SKIP_INCREMENTAL_REPAIR) } {
+  if { $::env(DETAILED_METRICS) } {
+    report_metrics 5 "global route pre repair design"
+  }
+
+  # Repair de..."
+    (file "/OpenROAD-flow-scripts/flow/scripts/global_route.tcl" line 87)
+    invoked from within
+"source /OpenROAD-flow-scripts/flow/scripts/global_route.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel #0 [list source $::env(STEP_TCL)] "
+    invoked from within
+"if { [catch { uplevel #0 [list source $::env(STEP_TCL)] } msg opts] != 0 } {
+  if { [catch { write_failure_checkpoint } checkpoint_error] } {
+    puts..."
+    (file "/OpenROAD-flow-scripts/flow/scripts/run_step.tcl" line 26)
+Elapsed time: 0:05.67[h:]min:sec. CPU time: user 37.27 sys 0.94 (674%). Peak memory: 186888KB.

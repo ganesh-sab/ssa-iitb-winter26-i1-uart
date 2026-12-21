@@ -26,3 +26,11 @@ vvp /tmp/uart_sim.vvp
 ## Licence & AI Disclosure
 - Code, RTL, scripts, and testbenches are licensed under Apache License 2.0; documentation and figures under CC BY 4.0.
 - AI coding assistance was used to draft the F1-F6 testbench and flow configuration templates; all code and logs were verified locally.
+
+## Week-2 Sweep (4 Periods x 3 Utilizations = 12 Runs)
+- **Pre-sweep predictions (committed before the sweep):** `predictions/predictions.md`
+- **Raw results table:** `results/sweep_results.csv` (11/12 passed; `p1p5_u60` failed during `5_1_grt` with `[ERROR DPL-0038] Utilization greater than 100%, impossible to legalize` after reaching 103.2% utilization)
+- **Reproduce all 12 runs and rebuild the CSV in one command:**
+```bash
+docker run --rm -v "$(pwd):/work" openroad/orfs:latest bash /work/flow/run_sweep.sh
+```

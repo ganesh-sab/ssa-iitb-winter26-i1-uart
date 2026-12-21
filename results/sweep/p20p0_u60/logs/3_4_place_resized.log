@@ -1,0 +1,92 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 16 thread(s).
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1797541142-ed1652ed.blib
+read_db ./results/sky130hd/uart/p20p0_u60/3_3_place_gp.odb
+read_sdc ./results/sky130hd/uart/p20p0_u60/3_3_place_gp.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+estimate_parasitics
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       587
+       10 |     +0.0% |       0 |       0 |             0 |       577
+       20 |     +0.0% |       0 |       0 |             0 |       567
+       30 |     +0.0% |       0 |       0 |             0 |       557
+       40 |     +0.0% |       0 |       0 |             0 |       547
+       50 |     +0.0% |       0 |       0 |             0 |       537
+       60 |     +0.0% |       0 |       0 |             0 |       527
+       70 |     +0.0% |       0 |       0 |             0 |       517
+       80 |     +0.0% |       0 |       0 |             0 |       507
+       90 |     +0.0% |       0 |       0 |             0 |       497
+      100 |     +0.0% |       0 |       0 |             0 |       487
+      110 |     +0.0% |       0 |       0 |             0 |       477
+      120 |     +0.0% |       0 |       0 |             0 |       467
+      130 |     +0.0% |       0 |       0 |             0 |       457
+      140 |     +0.0% |       0 |       0 |             0 |       447
+      150 |     +0.0% |       0 |       0 |             0 |       437
+      160 |     +0.0% |       0 |       0 |             0 |       427
+      170 |     +0.0% |       0 |       0 |             0 |       417
+      180 |     +0.0% |       0 |       0 |             0 |       407
+      190 |     +0.0% |       0 |       0 |             0 |       397
+      200 |     +0.0% |       0 |       0 |             0 |       387
+      210 |     +0.0% |       0 |       0 |             0 |       377
+      220 |     +0.0% |       0 |       0 |             0 |       367
+      230 |     +0.0% |       0 |       0 |             0 |       357
+      240 |     +0.0% |       0 |       0 |             0 |       347
+      250 |     +0.0% |       0 |       0 |             0 |       337
+      260 |     +0.0% |       0 |       0 |             0 |       327
+      270 |     +0.0% |       0 |       0 |             0 |       317
+      280 |     +0.0% |       0 |       0 |             0 |       307
+      290 |     +0.0% |       0 |       0 |             0 |       297
+      300 |     +0.0% |       0 |       0 |             0 |       287
+      310 |     +0.0% |       0 |       0 |             0 |       277
+      320 |     +0.0% |       0 |       0 |             0 |       267
+      330 |     +0.0% |       0 |       0 |             0 |       257
+      340 |     +0.0% |       0 |       0 |             0 |       247
+      350 |     +0.0% |       0 |       0 |             0 |       237
+      360 |     +0.0% |       0 |       0 |             0 |       227
+      370 |     +0.0% |       0 |       0 |             0 |       217
+      380 |     +0.0% |       0 |       0 |             0 |       207
+      390 |     +0.0% |       0 |       0 |             0 |       197
+      400 |     +0.0% |       0 |       0 |             0 |       187
+      410 |     +0.0% |       0 |       0 |             0 |       177
+      420 |     +0.0% |       0 |       0 |             0 |       167
+      430 |     +0.0% |       0 |       0 |             0 |       157
+      440 |     +0.0% |       0 |       0 |             0 |       147
+      450 |     +0.0% |       0 |       0 |             0 |       137
+      460 |     +0.0% |       0 |       0 |             0 |       127
+      470 |     +0.0% |       0 |       0 |             0 |       117
+      480 |     +0.0% |       0 |       0 |             0 |       107
+      490 |     +0.0% |       0 |       0 |             0 |        97
+      500 |     +0.0% |       0 |       0 |             0 |        87
+      510 |     +0.0% |       0 |       0 |             0 |        77
+      520 |     +0.0% |       0 |       0 |             0 |        67
+      530 |     +0.0% |       0 |       0 |             0 |        57
+      540 |     +0.0% |       0 |       0 |             0 |        47
+      550 |     +0.0% |       0 |       0 |             0 |        37
+      560 |     +0.0% |       0 |       0 |             0 |        27
+      570 |     +0.0% |       0 |       0 |             0 |        17
+      580 |     +0.0% |       0 |       0 |             0 |         7
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.03s
+Floating nets: 
+Report metrics stage 3, resizer...
+
+==========================================================================
+resizer report_design_area
+--------------------------------------------------------------------------
+Design area 4763 um^2 65% utilization.
+Instance count before 647, after 647
+Pin count before 1937, after 1937
+write_sdc -no_timestamp ./results/sky130hd/uart/p20p0_u60/3_4_place_resized.sdc
+write_db ./results/sky130hd/uart/p20p0_u60/3_4_place_resized.odb
+Elapsed time: 0:00.78[h:]min:sec. CPU time: user 0.73 sys 0.16 (114%). Peak memory: 264612KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_4_place_resized      .odb          0        1     1.14      258 99cfd17838
+3_4_place_resized      .sdc                                       c92b37d079

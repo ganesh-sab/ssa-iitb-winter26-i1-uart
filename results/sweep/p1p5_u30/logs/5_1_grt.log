@@ -1,0 +1,505 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 16 thread(s).
+read_liberty ./objects/binary_libs/sky130hd/sky130_fd_sc_hd__tt_025C_1v80@12800135-1797541142-ed1652ed.blib
+read_db ./results/sky130hd/uart/p1p5_u30/4_cts.odb
+read_sdc ./results/sky130hd/uart/p1p5_u30/4_cts.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   uart
+Die area:                 ( 0 0 ) ( 127315 127315 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     886
+Number of terminals:      46
+Number of snets:          2
+Number of nets:           730
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 156.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 20973.
+[INFO DRT-0033] mcon shape region query size = 12014.
+[INFO DRT-0033] met1 shape region query size = 2786.
+[INFO DRT-0033] via shape region query size = 1035.
+[INFO DRT-0033] met2 shape region query size = 652.
+[INFO DRT-0033] via2 shape region query size = 828.
+[INFO DRT-0033] met3 shape region query size = 634.
+[INFO DRT-0033] via3 shape region query size = 828.
+[INFO DRT-0033] met4 shape region query size = 257.
+[INFO DRT-0033] via4 shape region query size = 41.
+[INFO DRT-0033] met5 shape region query size = 59.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0078]   Complete 1219 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 156 unique inst patterns.
+[INFO DRT-0084]   Complete 380 groups.
+#scanned instances     = 886
+#unique  instances     = 156
+#stdCellGenAp          = 4723
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 3506
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 2230
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:24, elapsed time = 00:00:01, memory = 136.71 (MB), peak = 136.42 (MB)
+set_global_routing_layer_adjustment met1 0.10000000149011612
+set_global_routing_layer_adjustment met2 0.10000000149011612
+set_global_routing_layer_adjustment met3 0.10000000149011612
+set_global_routing_layer_adjustment met4 0.10000000149011612
+set_global_routing_layer_adjustment met5 0.10000000149011612
+global_route -congestion_report_file ./reports/sky130hd/uart/p1p5_u30/congestion.rpt -congestion_iterations 10 -congestion_report_iter_step 5 -verbose -use_cugr
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 1287
+[INFO GRT-0019] Found 10 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 16
+Design statistics
+Nets:                725
+Special nets:        2
+Routing layers:      6
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal       4611          4150          10.00%
+met2       Vertical         4442          3998          10.00%
+met3       Horizontal       2977          2679          10.01%
+met4       Vertical         1921          1729          9.99%
+met5       Horizontal        340           306          10.00%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Stage 2: Re-route of nets with negative slack.
+Routing statistics
+Wire length:           35833
+Total via count:       3066
+Total congestion:      0.00
+Min resource:          0.00
+Bottleneck:            (5, 0, 2)
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)
+--------------------------------------------------------------------------
+li1       V         0.00         0.00         0.00         0.00       0.00
+met1      H      4149.51       780.00       170.06       950.06      22.90
+met2      V      3997.84       844.00       117.07       961.07      24.04
+met3      H      2679.48        87.21        10.78        97.98       3.66
+met4      V      1728.90        70.43         5.21        75.64       4.38
+met5      H       306.00         0.00         0.00         0.00       0.00
+--------------------------------------------------------------------------
+Total           12861.73      1781.64       303.11      2084.75      16.21
+[INFO GRT-0018] Total wirelength: 21321 um
+[INFO GRT-0014] Routed nets: 725
+[INFO GRT-0303] Global routing runtime = 00:00:00
+estimate_parasitics
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       737
+       10 |     +0.0% |       0 |       0 |             0 |       727
+       20 |     +0.0% |       0 |       0 |             0 |       717
+       30 |     +0.0% |       0 |       0 |             0 |       707
+       40 |     +0.0% |       0 |       0 |             0 |       697
+       50 |     +0.0% |       0 |       0 |             0 |       687
+       60 |     +0.0% |       0 |       0 |             0 |       677
+       70 |     +0.0% |       0 |       0 |             0 |       667
+       80 |     +0.0% |       0 |       0 |             0 |       657
+       90 |     +0.0% |       0 |       0 |             0 |       647
+      100 |     +0.0% |       0 |       0 |             0 |       637
+      110 |     +0.0% |       0 |       0 |             0 |       627
+      120 |     +0.0% |       0 |       0 |             0 |       617
+      130 |     +0.0% |       0 |       0 |             0 |       607
+      140 |     +0.0% |       0 |       0 |             0 |       597
+      150 |     +0.0% |       0 |       0 |             0 |       587
+      160 |     +0.0% |       0 |       0 |             0 |       577
+      170 |     +0.0% |       0 |       0 |             0 |       567
+      180 |     +0.0% |       0 |       0 |             0 |       557
+      190 |     +0.0% |       0 |       0 |             0 |       547
+      200 |     +0.0% |       0 |       0 |             0 |       537
+      210 |     +0.0% |       0 |       0 |             0 |       527
+      220 |     +0.0% |       0 |       0 |             0 |       517
+      230 |     +0.0% |       0 |       0 |             0 |       507
+      240 |     +0.0% |       0 |       0 |             0 |       497
+      250 |     +0.0% |       0 |       0 |             0 |       487
+      260 |     +0.0% |       0 |       0 |             0 |       477
+      270 |     +0.0% |       0 |       0 |             0 |       467
+      280 |     +0.0% |       0 |       0 |             0 |       457
+      290 |     +0.0% |       0 |       0 |             0 |       447
+      300 |     +0.0% |       0 |       0 |             0 |       437
+      310 |     +0.0% |       0 |       0 |             0 |       427
+      320 |     +0.0% |       0 |       0 |             0 |       417
+      330 |     +0.0% |       0 |       0 |             0 |       407
+      340 |     +0.0% |       0 |       0 |             0 |       397
+      350 |     +0.0% |       0 |       0 |             0 |       387
+      360 |     +0.0% |       0 |       0 |             0 |       377
+      370 |     +0.0% |       0 |       0 |             0 |       367
+      380 |     +0.0% |       0 |       0 |             0 |       357
+      390 |     +0.0% |       0 |       0 |             0 |       347
+      400 |     +0.0% |       0 |       0 |             0 |       337
+      410 |     +0.0% |       0 |       0 |             0 |       327
+      420 |     +0.0% |       0 |       0 |             0 |       317
+[WARNING RSZ-0104] Net _459_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _458_ only has one pin. Check if it is intended to be dangling.
+      430 |     +0.0% |       0 |       0 |             0 |       307
+[WARNING RSZ-0104] Net _457_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _456_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _455_ only has one pin. Check if it is intended to be dangling.
+      440 |     +0.0% |       0 |       0 |             0 |       297
+      450 |     +0.0% |       0 |       0 |             0 |       287
+      460 |     +0.0% |       0 |       0 |             0 |       277
+      470 |     +0.0% |       0 |       0 |             0 |       267
+      480 |     +0.0% |       0 |       0 |             0 |       257
+      490 |     +0.0% |       0 |       0 |             0 |       247
+      500 |     +0.0% |       0 |       0 |             0 |       237
+      510 |     +0.0% |       0 |       0 |             0 |       227
+      520 |     +0.0% |       0 |       0 |             0 |       217
+      530 |     +0.0% |       0 |       0 |             0 |       207
+      540 |     +0.0% |       0 |       0 |             0 |       197
+      550 |     +0.0% |       0 |       0 |             0 |       187
+      560 |     +0.0% |       0 |       0 |             0 |       177
+      570 |     +0.0% |       0 |       0 |             0 |       167
+      580 |     +0.0% |       0 |       0 |             0 |       157
+      590 |     +0.0% |       0 |       0 |             0 |       147
+      600 |     +0.0% |       0 |       0 |             0 |       137
+      610 |     +0.0% |       0 |       0 |             0 |       127
+      620 |     +0.0% |       0 |       0 |             0 |       117
+      630 |     +0.0% |       0 |       0 |             0 |       107
+      640 |     +0.0% |       0 |       0 |             0 |        97
+      650 |     +0.0% |       0 |       0 |             0 |        87
+      660 |     +0.0% |       0 |       0 |             0 |        77
+      670 |     +0.0% |       0 |       0 |             0 |        67
+      680 |     +0.0% |       0 |       0 |             0 |        57
+      690 |     +0.0% |       0 |       0 |             0 |        47
+      700 |     +0.0% |       0 |       0 |             0 |        37
+      710 |     +0.0% |       0 |       0 |             0 |        27
+      720 |     +0.0% |       0 |       0 |             0 |        17
+      730 |     +0.0% |       0 |       0 |             0 |         7
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.05s
+global_route -start_incremental
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 47.7%
+[INFO DPL-0501] Legalized with 0 moves: displacement total 0.0 u, max 0.0 u; HPWL 10971.9 -> 10971.9 u (+0.0 %).
+[INFO DPL-0500] Runtime: 0.00s
+global_route -end_incremental -congestion_report_file ./reports/sky130hd/uart/p1p5_u30/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+estimate_parasitics
+repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -match_cell_footprint -verbose
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 78 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 78 out of 78 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |    TNS     |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpoint
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.660 |      -35.3 |     78 | uart_rx_inst.prescale_reg\[17\]$_SDFFE_PP0P_/D
+       3* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      10* |       0 |       6 |        1 |      0 |     0 |    +0.4% |   -0.631 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      13* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      15* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      17* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      20* |       0 |       0 |        1 |      1 |     1 |    +0.6% |   -0.646 |      -37.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      21* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      23* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      25* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      27* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      29* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      30* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      31* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      33* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      37* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      40* |       0 |       1 |        1 |      0 |     1 |    +0.2% |   -0.655 |      -37.7 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      40* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      45* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      50* |       0 |       3 |        1 |      0 |     1 |    +0.3% |   -0.631 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      55* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      58* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      60* |       0 |       1 |        1 |      0 |     0 |    +0.2% |   -0.637 |      -36.9 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      61* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      64* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      67* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      70* |       0 |       1 |        1 |      0 |     1 |    +0.2% |   -0.655 |      -37.7 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      70* |       0 |       0 |        1 |      0 |     0 |    +0.1% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      78* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      80* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.637 |      -37.0 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      81* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      84* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      90* |       0 |       7 |        1 |      0 |     0 |    +0.5% |   -0.631 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+      97* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     100* |       0 |       2 |        1 |      1 |     1 |    +0.7% |   -0.646 |      -37.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     107* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     110* |       0 |       2 |        1 |      1 |     1 |    +0.7% |   -0.646 |      -37.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     112* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     117* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     120* |       0 |       2 |        1 |      0 |     2 |    +0.3% |   -0.646 |      -37.5 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     122* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     129* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     130* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     135* |       0 |       2 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     140* |       0 |       4 |        1 |      1 |     1 |    +0.8% |   -0.652 |      -37.5 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     140* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     146* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     150* |       0 |       4 |        1 |      1 |     1 |    +0.8% |   -0.652 |      -37.5 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     151* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     156* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     160* |       0 |       5 |        1 |      0 |     1 |    +0.4% |   -0.648 |      -37.3 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     163* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     169* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     170* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     175* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     180* |       0 |       6 |        1 |      0 |     1 |    +0.5% |   -0.656 |      -37.5 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     180* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     184* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     190* |       0 |       5 |        1 |      1 |     2 |    +0.9% |   -0.652 |      -37.5 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     190* |       0 |       3 |        1 |      0 |     0 |    +0.3% |   -0.628 |      -36.8 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     198* |       0 |       3 |        2 |      0 |     1 |    +0.6% |   -0.628 |      -36.5 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     200* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     205* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     210* |       0 |       4 |        4 |      1 |     2 |    +1.3% |   -0.628 |      -37.9 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     211* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     217* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     220* |       0 |       3 |        3 |      1 |     2 |    +1.1% |   -0.644 |      -38.2 |     78 | uart_tx_inst.data_reg\[7\]$_DFFE_PP_/DE
+     223* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     229* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     230* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     235* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     240* |       0 |       4 |        4 |      1 |     2 |    +1.3% |   -0.628 |      -37.9 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     241* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     247* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     250* |       0 |       3 |        3 |      1 |     2 |    +1.1% |   -0.644 |      -38.2 |     78 | uart_tx_inst.data_reg\[7\]$_DFFE_PP_/DE
+     253* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     259* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     260* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     263* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     266* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     270* |       0 |       5 |        3 |      0 |     2 |    +0.8% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     270* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     273* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     277* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     280* |       0 |       4 |        3 |      0 |     2 |    +0.7% |   -0.628 |      -37.1 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     281* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     284* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     288* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     290* |       0 |       3 |        3 |      0 |     2 |    +0.7% |   -0.646 |      -37.1 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     293* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     296* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     300* |       0 |       5 |        3 |      0 |     2 |    +0.8% |   -0.648 |      -36.9 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     301* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     306* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     309* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     310* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     314* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     318* |       0 |       3 |        3 |      0 |     1 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     320* |       0 |       3 |        3 |      0 |     2 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     323* |       0 |       3 |        3 |      0 |     2 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     329* |       0 |       3 |        3 |      0 |     2 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     330* |       0 |       3 |        3 |      0 |     2 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     334* |       0 |       3 |        3 |      0 |     2 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     338* |       0 |       3 |        3 |      0 |     2 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     340* |       0 |       3 |        3 |      0 |     3 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     343* |       0 |       3 |        3 |      0 |     2 |    +0.7% |   -0.628 |      -36.4 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     349* |       1 |       6 |        3 |      0 |     3 |    +0.6% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     350* |       1 |       6 |        3 |      0 |     3 |    +0.6% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     350* |       1 |       6 |        3 |      0 |     3 |    +0.6% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     352* |       1 |       6 |        3 |      0 |     4 |    +0.6% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     355* |       1 |       8 |        3 |      0 |     4 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     357* |       1 |       8 |        3 |      0 |     5 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     360* |       1 |       8 |        3 |      0 |     7 |    +0.7% |   -0.628 |      -37.3 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     363* |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     365* |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     365* |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     366+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     367+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     368+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     369+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     370+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     370+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     371+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     372+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     373+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     374+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     375+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     376+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     377+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     378+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     379+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     380+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     380+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     381+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     382+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     383+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     384+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     385+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     386+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     387+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     388+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     389+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     390+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     390+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     391+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     392+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     393+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     394+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     395+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     396+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     397+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     398+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     399+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     400+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     400+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     401+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     402+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     403+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     404+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     405+ |       1 |       8 |        3 |      0 |     9 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     407+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     408+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     409+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     410+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     410+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     411+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     412+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     413+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     414+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     415+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     416+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     417+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     418+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     419+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     420+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     420+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     421+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     422+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     423+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     424+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     425+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     426+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     427+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     428+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     429+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     430+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     430+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     431+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     432+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     433+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     434+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     435+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     436+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     437+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     438+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     439+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     440+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     440+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     441+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     442+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     443+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+     444+ |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+    final |       1 |       8 |        3 |      0 |    10 |    +0.7% |   -0.628 |      -37.2 |     78 | uart_rx_inst.data_reg\[3\]$_SDFFCE_PP0P_/DE
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0059] Removed 1 buffers.
+[INFO RSZ-0040] Inserted 3 buffers.
+[INFO RSZ-0051] Resized 8 instances: 8 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 10 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 3.91s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.02s
+global_route -start_incremental
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 48.0%
+[INFO DPL-0501] Legalized with 324 moves: displacement total 61.0 u, max 9.6 u; HPWL 10976.7 -> 11007.9 u (+0.3 %).
+[INFO DPL-0500] Runtime: 0.01s
+check_placement -placeable -verbose
+global_route -end_incremental -congestion_report_file ./reports/sky130hd/uart/p1p5_u30/congestion_post_repair_timing.rpt
+estimate_parasitics
+Repair antennas...
+[INFO GRT-0012] Found 0 antenna violations.
+check_placement -placeable -verbose
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Estimate parasitics...
+estimate_parasitics
+Report metrics stage 5, global route...
+
+==========================================================================
+global route report_design_area
+--------------------------------------------------------------------------
+Design area 7213 um^2 48% utilization.
+[INFO FLW-0007] clock clk period 1.500000
+[INFO FLW-0008] Clock clk period 2.019
+[INFO FLW-0009] Clock clk slack -0.626
+write_sdc -no_timestamp ./results/sky130hd/uart/p1p5_u30/updated_clks.sdc
+[INFO FLW-0011] Path endpoint path count 123
+write_sdc -no_timestamp ./results/sky130hd/uart/p1p5_u30/5_1_grt.sdc
+write_db ./results/sky130hd/uart/p1p5_u30/5_1_grt.odb
+Elapsed time: 0:06.95[h:]min:sec. CPU time: user 32.39 sys 1.82 (492%). Peak memory: 209608KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_1_grt                .odb          6       34     4.92      204 3eb45e1c41
+5_1_grt                .sdc                                       2d0c7eff07

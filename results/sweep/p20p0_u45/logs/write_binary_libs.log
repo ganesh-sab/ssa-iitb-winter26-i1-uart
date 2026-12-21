@@ -1,0 +1,7 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 16 thread(s).
+Binary liberty files: 0 written, 1 already cached
+Elapsed time: 0:00.12[h:]min:sec. CPU time: user 0.09 sys 0.03 (99%). Peak memory: 94044KB.
