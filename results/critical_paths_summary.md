@@ -17,8 +17,8 @@ Each excerpt file below is extracted directly from `reports/6_finish.rpt` (`Path
 ```text
 Startpoint: uart_tx_inst.bit_cnt[0]$_SDFFE_PP0P_
 Endpoint: uart_tx_inst.prescale_reg[13]$_SDFFE_PP0P_
-Launch pin line : 
-Capture pin line: 
+Launch pin line : 3    0.01    0.11    0.35    0.69 ^ uart_tx_inst.bit_cnt[0]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+Capture pin line: 0.32    0.00    2.56 ^ uart_tx_inst.prescale_reg[13]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)
 0.16   slack (MET)
 ```
 
@@ -26,8 +26,8 @@ Capture pin line:
 ```text
 Startpoint: uart_tx_inst.bit_cnt[0]$_SDFFE_PP0P_
 Endpoint: uart_tx_inst.prescale_reg[13]$_SDFFE_PP0P_
-Launch pin line : 
-Capture pin line: 
+Launch pin line : 3    0.01    0.11    0.35    0.69 ^ uart_tx_inst.bit_cnt[0]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+Capture pin line: 0.33    0.00    2.68 ^ uart_tx_inst.prescale_reg[13]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)
 0.54   slack (MET)
 ```
 
@@ -35,8 +35,8 @@ Capture pin line:
 ```text
 Startpoint: uart_rx_inst.prescale_reg[9]$_SDFFE_PP0P_
 Endpoint: uart_rx_inst.data_reg[3]$_SDFFCE_PP0P_
-Launch pin line : 
-Capture pin line: 
+Launch pin line : 5    0.02    0.09    0.36    0.71 v uart_rx_inst.prescale_reg[9]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+Capture pin line: 0.11    0.00    2.49 ^ uart_rx_inst.data_reg[3]$_SDFFCE_PP0P_/DE (sky130_fd_sc_hd__edfxtp_1)
 0.58   slack (MET)
 ```
 
@@ -44,8 +44,8 @@ Capture pin line:
 ```text
 Startpoint: uart_rx_inst.prescale_reg[9]$_SDFFE_PP0P_
 Endpoint: uart_rx_inst.data_reg[3]$_SDFFCE_PP0P_
-Launch pin line : 
-Capture pin line: 
+Launch pin line : 5    0.02    0.09    0.36    0.70 v uart_rx_inst.prescale_reg[9]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+Capture pin line: 0.11    0.00    2.53 ^ uart_rx_inst.data_reg[3]$_SDFFCE_PP0P_/DE (sky130_fd_sc_hd__edfxtp_1)
 0.54   slack (MET)
 ```
 
@@ -53,8 +53,8 @@ Capture pin line:
 ```text
 Startpoint: uart_rx_inst.prescale_reg[9]$_SDFFE_PP0P_
 Endpoint: uart_rx_inst.prescale_reg[15]$_SDFFE_PP0P_
-Launch pin line : 
-Capture pin line: 
+Launch pin line : 2    0.01    0.04    0.31    0.64 v uart_rx_inst.prescale_reg[9]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+Capture pin line: 0.04    0.00    2.34 v uart_rx_inst.prescale_reg[15]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)
 -0.61   slack (VIOLATED)
 ```
 
@@ -62,8 +62,8 @@ Capture pin line:
 ```text
 Startpoint: uart_rx_inst.prescale_reg[9]$_SDFFE_PP0P_
 Endpoint: uart_rx_inst.prescale_reg[17]$_SDFFE_PP0P_
-Launch pin line : 
-Capture pin line: 
+Launch pin line : 2    0.01    0.05    0.33    0.69 v uart_rx_inst.prescale_reg[9]$_SDFFE_PP0P_/Q (sky130_fd_sc_hd__dfxtp_1)
+Capture pin line: 0.09    0.00    2.41 ^ uart_rx_inst.prescale_reg[17]$_SDFFE_PP0P_/D (sky130_fd_sc_hd__dfxtp_1)
 -0.61   slack (VIOLATED)
 ```
 

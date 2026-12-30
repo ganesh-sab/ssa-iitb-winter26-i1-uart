@@ -18,24 +18,20 @@ def parse_excerpt(path):
     start = next((l.strip() for l in lines if l.strip().startswith("Startpoint:")), "")
     end = next((l.strip() for l in lines if l.strip().startswith("Endpoint:")), "")
     slack = next((l.strip() for l in lines if "slack (" in l), "")
-    path_pins = []
-    in_data_path = False
+    sp = start.split(":", 1)[1].split()[0] if ":" in start else ""
+    ep = end.split(":", 1)[1].split()[0] if ":" in end else ""
+    launch_pin = ""
+    capture_pin = ""
     for l in lines:
-        if "clock network delay" in l:
-            in_data_path = True
-            continue
-        if in_data_path and "data arrival time" in l:
+        s = l.strip()
+        if "data arrival time" in s:
             break
-        if in_data_path and re.search(r"\s[\^v]\s+\S+", l):
-            path_pins.append(l.strip())
-    return {
-        "start": start,
-        "end": end,
-        "slack": slack,
-        "launch_pin": path_pins[0] if path_pins else "",
-        "capture_pin": path_pins[-1] if path_pins else "",
-    }
-
+        if re.search(r"\s[\^v]\s+", l):
+            if sp and (sp + "/" in s or sp + " " in s) and "/CLK" not in s and not launch_pin:
+                launch_pin = s
+            if ep and (ep + "/" in s or ep + " " in s):
+                capture_pin = s
+    return {"start": start, "end": end, "slack": slack, "launch_pin": launch_pin, "capture_pin": capture_pin}
 
 def main():
     sweep = load_csv("results/sweep_results.csv")
