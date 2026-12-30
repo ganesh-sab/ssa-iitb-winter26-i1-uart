@@ -24,6 +24,12 @@ def pick(metrics, keys):
             return metrics[k]
     return ""
 
+def to_float(val):
+    try:
+        return float(val) if val != "" else None
+    except (TypeError, ValueError):
+        return None
+
 def read_text(path):
     if not os.path.isfile(path):
         return ""
@@ -83,7 +89,8 @@ def extract_worst_setup_path(run_dir):
 def main():
     meta_csv, out_root, out_csv = sys.argv[1], sys.argv[2], sys.argv[3]
     fieldnames = [
-        "run_id", "period", "utilization", "status",
+        "run_id", "period", "utilization",
+        "flow_completed", "timing_met", "status",
         "synth_cell_count", "synth_cell_area",
         "final_cell_count", "final_design_area", "core_area", "die_area", "final_utilization",
         "setup_wns", "setup_tns", "fmax_mhz", "hold_wns", "clock_skew_setup",
@@ -99,7 +106,34 @@ def main():
             run_dir = os.path.join(out_root, run_id)
             metrics = load_metrics(os.path.join(run_dir, "logs"))
             rc = int(meta["exit_code"])
-            status = "PASS" if rc == 0 else "FAILED: " + extract_fail_reason(run_dir, meta.get("fail_reason", ""))
+
+            setup_wns_raw = pick(metrics, ["finish__timing__setup__ws"])
+            hold_wns_raw = pick(metrics, ["finish__timing__hold__ws"])
+            setup_wns_f = to_float(setup_wns_raw)
+            hold_wns_f = to_float(hold_wns_raw)
+
+            if rc != 0:
+                flow_completed = "NO"
+                timing_met = "NO"
+                status = "FAILED: " + extract_fail_reason(run_dir, meta.get("fail_reason", ""))
+            else:
+                flow_completed = "YES"
+                if setup_wns_f is not None and hold_wns_f is not None:
+                    if setup_wns_f >= 0.0 and hold_wns_f >= 0.0:
+                        timing_met = "YES"
+                        status = "TIMING_MET"
+                    elif setup_wns_f < 0.0 and hold_wns_f < 0.0:
+                        timing_met = "NO"
+                        status = "SETUP_AND_HOLD_VIOLATION"
+                    elif setup_wns_f < 0.0:
+                        timing_met = "NO"
+                        status = "SETUP_VIOLATION"
+                    else:
+                        timing_met = "NO"
+                        status = "HOLD_VIOLATION"
+                else:
+                    timing_met = "UNKNOWN"
+                    status = "FLOW_COMPLETED_NO_TIMING"
 
             fmax_raw = pick(metrics, ["finish__timing__fmax__clock:clk", "finish__timing__fmax"])
             fmax_mhz = f"{float(fmax_raw) / 1e6:.2f}" if fmax_raw != "" else ""
@@ -115,6 +149,8 @@ def main():
                 "run_id": run_id,
                 "period": meta["period"],
                 "utilization": meta["utilization"],
+                "flow_completed": flow_completed,
+                "timing_met": timing_met,
                 "status": status,
                 "synth_cell_count": pick(metrics, ["synth__design__instance__count__stdcell"]),
                 "synth_cell_area": pick(metrics, ["synth__design__instance__area__stdcell"]),
@@ -123,10 +159,10 @@ def main():
                 "core_area": pick(metrics, ["finish__design__core__area"]),
                 "die_area": pick(metrics, ["finish__design__die__area"]),
                 "final_utilization": pick(metrics, ["finish__design__instance__utilization__stdcell"]),
-                "setup_wns": pick(metrics, ["finish__timing__setup__ws"]),
+                "setup_wns": setup_wns_raw,
                 "setup_tns": pick(metrics, ["finish__timing__setup__tns"]),
                 "fmax_mhz": fmax_mhz,
-                "hold_wns": pick(metrics, ["finish__timing__hold__ws"]),
+                "hold_wns": hold_wns_raw,
                 "clock_skew_setup": pick(metrics, ["finish__clock__skew__setup"]),
                 "setup_buffer_cts": pick(metrics, ["cts__design__instance__count__setup_buffer"]),
                 "setup_buffer_grt": pick(metrics, ["globalroute__design__instance__count__setup_buffer"]),

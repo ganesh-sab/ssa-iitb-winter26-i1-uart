@@ -1,0 +1,45 @@
+﻿[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0505] Runtime: 2.86s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.03s
+global_route -start_incremental
+detailed_placement -quiet
+[INFO DPL-0009] Utilization: 103.2%
+[ERROR DPL-0038] Utilization greater than 100%, impossible to legalize
+Writing failure checkpoint ./results/sky130hd/uart/p1p5_u60/5_1_grt-failed.odb
+DPL-0038
+    while executing
+"dpl::detailed_placement_cmd $max_displacement_x $max_displacement_y  $file_name [info exists flags(-incremental)]  [info exists flags(-use_diamond_leg..."
+    (procedure "detailed_placement" line 58)
+    invoked from within
+"detailed_placement -quiet"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel 1 [list $cmd {*}$args]"
+    (procedure "log_cmd" line 13)
+    invoked from within
+"log_cmd detailed_placement {*}$::env(DETAIL_PLACEMENT_ARGS) {*}$args"
+    (procedure "detailed_placement_helper" line 2)
+    invoked from within
+"detailed_placement_helper -quiet"
+    invoked from within
+"if { !$::env(SKIP_INCREMENTAL_REPAIR) } {
+  if { $::env(DETAILED_METRICS) } {
+    report_metrics 5 "global route pre repair design"
+  }
+
+  # Repair de..."
+    (file "/OpenROAD-flow-scripts/flow/scripts/global_route.tcl" line 87)
+    invoked from within
+"source /OpenROAD-flow-scripts/flow/scripts/global_route.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel #0 [list source $::env(STEP_TCL)] "
+    invoked from within
+"if { [catch { uplevel #0 [list source $::env(STEP_TCL)] } msg opts] != 0 } {
+  if { [catch { write_failure_checkpoint } checkpoint_error] } {
+    puts..."
+    (file "/OpenROAD-flow-scripts/flow/scripts/run_step.tcl" line 26)
+Elapsed time: 0:05.67[h:]min:sec. CPU time: user 37.27 sys 0.94 (674%). Peak memory: 186888KB.
+make[1]: *** [Makefile:665: do-5_1_grt] Error 1
+make: *** [Makefile:665: results/sky130hd/uart/p1p5_u60/5_1_grt.odb] Error 2

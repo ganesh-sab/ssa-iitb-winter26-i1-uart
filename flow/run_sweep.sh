@@ -7,7 +7,8 @@ UTILS=(${SWEEP_UTILS:-30 45 60})
 
 WORK_DIR="/work"
 ORFS_FLOW="/OpenROAD-flow-scripts/flow"
-OUT_ROOT="${WORK_DIR}/results/sweep"
+OUT_ROOT="${SWEEP_OUT_ROOT:-${WORK_DIR}/results/sweep}"
+OUT_CSV="${SWEEP_OUT_CSV:-${WORK_DIR}/results/sweep_results.csv}"
 META_CSV="${OUT_ROOT}/run_meta.csv"
 
 source /OpenROAD-flow-scripts/env.sh
@@ -52,14 +53,14 @@ for p in "${PERIODS[@]}"; do
       if [ -z "${fail_reason}" ]; then
         fail_reason=$(tail -n 1 "${run_out}/make.log" | tr -d "\r," | tr "\"" " " | cut -c1-120 || true)
       fi
-      echo "FAILED ${run_id} (rc=${rc}, ${elapsed}s): ${fail_reason}"
+      echo "FLOW FAILED ${run_id} (rc=${rc}, ${elapsed}s): ${fail_reason}"
     else
-      echo "PASSED ${run_id} (${elapsed}s)"
+      echo "FLOW COMPLETED ${run_id} (${elapsed}s) -- see CSV timing_met for slack pass/fail"
     fi
 
     echo "${run_id},${p},${u},${rc},${elapsed},\"${fail_reason}\"" >> "${META_CSV}"
   done
 done
 
-python3 "${WORK_DIR}/flow/parse_results.py" "${META_CSV}" "${OUT_ROOT}" "${WORK_DIR}/results/sweep_results.csv"
-echo "Done. Results written to ${WORK_DIR}/results/sweep_results.csv"
+python3 "${WORK_DIR}/flow/parse_results.py" "${META_CSV}" "${OUT_ROOT}" "${OUT_CSV}"
+echo "Done. Results written to ${OUT_CSV}"

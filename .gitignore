@@ -16,3 +16,12 @@ __pycache__/
 Thumbs.db
 .DS_Store
 .vscode/
+
+# Generated sweep runs (keep summary CSV, run_meta.csv, excerpts, and one complete example run)
+results/sweep/*
+!results/sweep/run_meta.csv
+!results/sweep/p3p0_u45/
+
+# Generated held-out run outputs (keep summary CSV, run_meta.csv, and excerpts)
+results/held_out/*
+!results/held_out/run_meta.csv
